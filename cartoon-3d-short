@@ -1,0 +1,73 @@
+
+
+
+
+⸻
+
+name: cartoon-3d-short
+description: Create vertical 3D cartoon shorts with original characters, cinematic environments, animation and captions. Trigger phrases: “вот тема”, “сделай ролик”.
+
+Cartoon 3D Short Skill
+
+Purpose
+
+Create original cinematic 3D cartoon shorts for YouTube Shorts, TikTok and Instagram Reels.
+
+Video format
+
+* Resolution: 1080x1920
+* Aspect ratio: 9:16
+* Frame rate: 30 FPS
+* Default duration: 60 seconds
+* Final target: 1440x2560
+
+Visual style
+
+* Stylized 3D cartoon environments.
+* Original characters with consistent appearance.
+* Cinematic lighting and depth.
+* Clear silhouettes and readable expressions.
+* Smooth camera movement.
+* Consistent color grading.
+* No copied characters, scenes or shots.
+
+Subtitles
+
+* Support Russian and English.
+* Use 1–3 words per caption.
+* Bold white font.
+* Font must support Cyrillic.
+* Thin black outline.
+* Horizontal center alignment.
+* Vertical center at 70% of frame height.
+* Change captions on the first frame of each spoken word.
+* Exclude subtitle strip from visual style measurements.
+
+Animation
+
+* Synchronize character reactions with spoken words.
+* Start reactions 0–3 frames before the corresponding word.
+* Use expressive gestures and facial animation.
+* Maintain consistent character proportions.
+* Use original scene designs.
+
+Production order
+
+1. Read the approved SCRIPT.md.
+2. Prepare voiceover only after separate paid-generation approval.
+3. Prepare word timings and captions.
+4. Create story.ts, build.ts, world.ts, toon.ts, cast.ts and lights.ts.
+5. Run TypeScript checks.
+6. Render key still frames.
+7. Inspect and compare frames with available style reports.
+8. Show still frames and STOP for approval.
+9. Render draft only after approval.
+10. Final 2K render requires separate approval.
+
+Quality rules
+
+* Never claim a render succeeded without checking the output file.
+* Never invent reference measurements.
+* Never copy reference content.
+* Stop and report any failed step.
+* Keep production stages sequential.
