@@ -1,0 +1,15 @@
+[project]
+name = “cartoon-shorts”
+version = “0.1.0”
+description = “Pipeline for vertical 3D cartoon shorts”
+requires-python = “>=3.11,<3.12”
+dependencies = [
+“faster-whisper”,
+“numpy”,
+“scipy”,
+“pillow”,
+“fonttools”,
+]
+
+[tool.uv]
+package = false
